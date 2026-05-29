@@ -77,11 +77,11 @@ export default function LandingPage() {
       buttonAnimation="blur-reveal"
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-wearing-hijab_23-2149288973.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-wearing-hijab_23-2149288973.jpg?_wi=1",
           imageAlt: "Elegant woman in a stylish abaya",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/elegant-fashionable-caucasian-female-pretty-white-suit-pants-posing-fashion-photoshoot_181624-57477.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/elegant-fashionable-caucasian-female-pretty-white-suit-pants-posing-fashion-photoshoot_181624-57477.jpg?_wi=1",
           imageAlt: "Woman in a modern modest outfit",
         },
         {
@@ -167,7 +167,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-wearing-hijab_23-2149288973.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-wearing-hijab_23-2149288973.jpg?_wi=2",
           imageAlt: "high quality fabric textile detail",
         },
         {
@@ -192,7 +192,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/elegant-fashionable-caucasian-female-pretty-white-suit-pants-posing-fashion-photoshoot_181624-57477.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/elegant-fashionable-caucasian-female-pretty-white-suit-pants-posing-fashion-photoshoot_181624-57477.jpg?_wi=2",
           imageAlt: "high quality fabric textile detail",
         },
       ]}
