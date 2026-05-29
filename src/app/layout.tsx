@@ -1,37 +1,28 @@
 import type { Metadata } from "next";
-import { Halant } from "next/font/google";
+import { Noto_Naskh_Arabic } from "next/font/google";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import "@/lib/gsap-setup";
 import { ServiceWrapper } from "@/components/ServiceWrapper";
 import Tag from "@/tag/Tag";
 import { getVisualEditScript } from "@/utils/visual-edit-script";
-import { Raleway } from "next/font/google";
 
 
 
 export const metadata: Metadata = {
-  title: 'Matjar Almarwa - Elegant Modest Fashion',
-  description: 'Discover exquisite Abayas, Hijabs, and modest fashion that blends tradition with modern style. Shop premium quality Islamic attire.',
-  keywords: ["Abayas, Hijabs, modest fashion, Islamic clothing, women's fashion, Matjar Almarwa, elegant, traditional, modern"],
+  title: 'متجر المروة - أزياء محتشمة أنيقة',
+  description: 'اكتشف العبايات والحجابات الفاخرة والأزياء المحتشمة التي تمزج بين التقاليد والأسلوب العصري. تسوق الملابس الإسلامية الفاخرة.',
+  keywords: ["عبايات", "حجابات", "أزياء محتشمة", "ملابس إسلامية", "أزياء نسائية", "متجر المروة", "أنيق", "تقليدي", "حديث"],
   openGraph: {
-    "title": "Matjar Almarwa - Elegant Modest Fashion",
-    "description": "Discover exquisite Abayas, Hijabs, and modest fashion that blends tradition with modern style. Shop premium quality Islamic attire.",
-    "url": "https://www.matjaralmarwa.com",
-    "siteName": "Matjar Almarwa",
-    "images": [
+    "title": "متجر المروة - أزياء محتشمة أنيقة",    "description": "اكتشف العبايات والحجابات الفاخرة والأزياء المحتشمة التي تمزج بين التقاليد والأسلوب العصري. تسوق الملابس الإسلامية الفاخرة.",    "url": "https://www.matjaralmarwa.com",    "siteName": "Matjar Almarwa",    "images": [
       {
-        "url": "http://img.b2bpic.net/free-photo/beautiful-woman-wearing-hijab_23-2149288973.jpg",
-        "alt": "Elegant woman in a stylish abaya"
+        "url": "http://img.b2bpic.net/free-photo/beautiful-woman-wearing-hijab_23-2149288973.jpg",        "alt": "Elegant woman in a stylish abaya"
       }
     ],
     "type": "website"
   },
   twitter: {
-    "card": "summary_large_image",
-    "title": "Matjar Almarwa - Elegant Modest Fashion",
-    "description": "Discover exquisite Abayas, Hijabs, and modest fashion that blends tradition with modern style. Shop premium quality Islamic attire.",
-    "images": [
+    "card": "summary_large_image",    "title": "متجر المروة - أزياء محتشمة أنيقة",    "description": "اكتشف العبايات والحجابات الفاخرة والأزياء المحتشمة التي تمزج بين التقاليد والأسلوب العصري. تسوق الملابس الإسلامية الفاخرة.",    "images": [
       "http://img.b2bpic.net/free-photo/beautiful-woman-wearing-hijab_23-2149288973.jpg"
     ]
   },
@@ -41,9 +32,9 @@ export const metadata: Metadata = {
   },
 };
 
-const raleway = Raleway({
-  variable: "--font-raleway",
-  subsets: ["latin"],
+const notoNaskhArabic = Noto_Naskh_Arabic({
+  variable: "--font-noto-naskh-arabic",  subsets: ["arabic"],
+  weight: ["400", "700"],
 });
 
 export default function RootLayout({
@@ -52,9 +43,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="ar" dir="rtl" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${raleway.variable} antialiased`}>
+        <body className={`${notoNaskhArabic.variable} antialiased`}>
           <Tag />
           {children}
           <script
