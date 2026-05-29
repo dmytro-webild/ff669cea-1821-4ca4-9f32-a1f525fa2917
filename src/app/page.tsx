@@ -228,13 +228,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       background={{
         variant: "plain"}}
-      tag="Get in Touch"
-      title="Connect With Matjar Almarwa"
-      description="Have a question or need assistance? Our team is here to help. Reach out to us anytime via our contact form or directly on WhatsApp (0646679989)."
+      tag="تواصل معنا"
+      title="تواصل مع متجر المروة"
+      description="هل لديك سؤال أو تحتاج إلى مساعدة؟ فريقنا هنا لمساعدتك. تواصل معنا في أي وقت عبر نموذج الاتصال الخاص بنا أو مباشرة على واتساب (0646679989)."
       tagAnimation="slide-up"
-      inputPlaceholder="Enter your email address"
-      buttonText="Send Message"
-      termsText="By sending a message, you agree to our privacy policy and terms of service."
+      inputPlaceholder="أدخل عنوان بريدك الإلكتروني"
+      buttonText="إرسال رسالة"
+      termsText="بإرسالك رسالة، فإنك توافق على سياسة الخصوصية وشروط الخدمة الخاصة بنا."
     />
   </div>
 
@@ -242,33 +242,33 @@ export default function LandingPage() {
       <FooterSimple
       columns={[
         {
-          title: "Shop",          items: [
+          title: "المتجر",          items: [
             {
-              label: "Abayas",              href: "#products"},
+              label: "العبايات",              href: "#products"},
             {
-              label: "Hijabs",              href: "#products"},
+              label: "الحجابات",              href: "#products"},
             {
-              label: "New Arrivals",              href: "#products"},
+              label: "المنتجات الجديدة",              href: "#products"},
           ],
         },
         {
-          title: "About",          items: [
+          title: "عنا",          items: [
             {
-              label: "Our Story",              href: "#about"},
+              label: "قصتنا",              href: "#about"},
             {
-              label: "Why Us",              href: "#features"},
+              label: "لماذا نحن",              href: "#features"},
           ],
         },
         {
-          title: "Support",          items: [
+          title: "الدعم",          items: [
             {
-              label: "FAQ",              href: "#faq"},
+              label: "الأسئلة الشائعة",              href: "#faq"},
             {
-              label: "Contact Us",              href: "#contact"},
+              label: "تواصل معنا",              href: "#contact"},
           ],
         },
         {
-          title: "Follow Us",          items: [
+          title: "تابعنا",          items: [
             {
               label: "Instagram",              href: "https://www.instagram.com/matjar_almarwa/"},
             {
@@ -276,8 +276,8 @@ export default function LandingPage() {
           ],
         },
       ]}
-      bottomLeftText="© 2023 Matjar Almarwa. All rights reserved."
-      bottomRightText="Privacy Policy · Terms of Service"
+      bottomLeftText="© 2023 متجر المروة. جميع الحقوق محفوظة."
+      bottomRightText="سياسة الخصوصية · شروط الخدمة"
     />
   </div>
       </ReactLenis>
